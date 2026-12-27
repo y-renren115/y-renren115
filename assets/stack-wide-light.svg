@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP','Yu Gothic UI','Segoe UI',sans-serif">
+<title>使える技術</title>
+<rect x="0.5" y="0.5" width="839.0" height="171.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="32.0" y="45.0" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start">フロントエンド</text>
+<rect x="162.0" y="26.0" width="96.6" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="210.3" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">TypeScript</text>
+<rect x="265.6" y="26.0" width="56.8" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="293.9" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">React</text>
+<rect x="329.3" y="26.0" width="71.9" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="365.3" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Next.js</text>
+<rect x="408.2" y="26.0" width="56.8" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="436.6" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Remix</text>
+<rect x="472.0" y="26.0" width="64.3" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="504.1" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Vue.js</text>
+<rect x="543.3" y="26.0" width="115.8" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="601.2" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Tailwind CSS</text>
+<rect x="666.1" y="26.0" width="86.9" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="709.6" y="45.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Storybook</text>
+<text x="32.0" y="91.0" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start">バックエンド</text>
+<rect x="162.0" y="72.0" width="119.2" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="221.6" y="91.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Ruby on Rails</text>
+<rect x="288.2" y="72.0" width="162.3" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="369.4" y="91.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Java（Spring Boot）</text>
+<rect x="457.5" y="72.0" width="64.3" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="489.7" y="91.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Kotlin</text>
+<rect x="528.8" y="72.0" width="76.0" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="566.8" y="91.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">GraphQL</text>
+<text x="32.0" y="137.0" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start">インフラ・DB</text>
+<rect x="162.0" y="118.0" width="45.9" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="184.9" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">AWS</text>
+<rect x="214.9" y="118.0" width="45.9" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="237.8" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">GCP</text>
+<rect x="267.7" y="118.0" width="64.3" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="299.9" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Docker</text>
+<rect x="339.0" y="118.0" width="128.8" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="403.4" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">GitHub Actions</text>
+<rect x="474.8" y="118.0" width="100.7" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="525.2" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">PostgreSQL</text>
+<rect x="582.6" y="118.0" width="63.0" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="614.1" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">MySQL</text>
+<rect x="652.6" y="118.0" width="56.8" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="681.0" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Redis</text>
+<rect x="716.4" y="118.0" width="81.5" height="28.0" fill="#eaeef2" stroke="#d1d9e0"/>
+<text x="757.1" y="137.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">BigQuery</text>
+</svg>
