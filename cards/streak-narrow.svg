@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="336" viewBox="0 0 400 336" role="img" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+<title>Contribution Streaks</title>
+<desc>Last year: 6861 contributions, Dec 28, 2025 – Dec 28, 2026. Current streak: 76 days, Oct 14, 2026 – Dec 28, 2026. Longest streak (last year): 76 days, Oct 14, 2026 – Dec 28, 2026</desc>
+<rect width="400" height="336" rx="5" fill="#282828"/>
+<path d="M24 114H376M24 222H376" stroke="#3c3836"/>
+<circle cx="78" cy="168" r="40" fill="none" stroke="#fe8019" stroke-width="6" stroke-dasharray="251.3274 251.3274" transform="rotate(-90 78 168)"/>
+<text x="78" y="62" font-size="30" text-anchor="middle" fill="#fabd2f" font-weight="600">6,861</text>
+<text x="78" y="81" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">contributions</text>
+<text x="257" y="54" font-size="16" text-anchor="middle" fill="#8ec07c" font-weight="600">Last year</text>
+<text x="257" y="83" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">Dec 28, 2025 – Dec 28, 2026</text>
+<text x="78" y="170" font-size="30" text-anchor="middle" fill="#fabd2f" font-weight="600">76</text>
+<text x="78" y="189" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">days</text>
+<text x="257" y="162" font-size="16" text-anchor="middle" fill="#8ec07c" font-weight="600">Current streak</text>
+<text x="257" y="191" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">Oct 14, 2026 – Dec 28, 2026</text>
+<text x="78" y="278" font-size="30" text-anchor="middle" fill="#fabd2f" font-weight="600">76</text>
+<text x="78" y="297" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">days</text>
+<text x="257" y="270" font-size="16" text-anchor="middle" fill="#8ec07c" font-weight="600">Longest streak (last year)</text>
+<text x="257" y="299" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">Oct 14, 2026 – Dec 28, 2026</text>
+</svg>

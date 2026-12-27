@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+<title>Contribution Graph</title>
+<desc>2026-12-15: 115, 2026-12-16: 77, 2026-12-17: 43, 2026-12-18: 49, 2026-12-19: 30, 2026-12-20: 45, 2026-12-21: 59, 2026-12-22: 214, 2026-12-23: 187, 2026-12-24: 272, 2026-12-25: 182, 2026-12-26: 69, 2026-12-27: 181, 2026-12-28: 27</desc>
+<rect width="400" height="300" rx="5" fill="#282828"/>
+<text x="200" y="38" font-size="20" text-anchor="middle" fill="#fabd2f" font-weight="600">Contribution Graph</text>
+<g transform="translate(24 146) rotate(-90)"><text x="0" y="0" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">Contributions</text></g>
+<text x="225" y="281" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">Days</text>
+<path d="M72 65V227" stroke="#3c3836"/>
+<path d="M72 227H378" stroke="#3c3836"/>
+<text x="64" y="231" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">0</text>
+<path d="M72 200H378" stroke="#3c3836"/>
+<text x="64" y="204" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">50</text>
+<path d="M72 173H378" stroke="#3c3836"/>
+<text x="64" y="177" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">100</text>
+<path d="M72 146H378" stroke="#3c3836"/>
+<text x="64" y="150" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">150</text>
+<path d="M72 119H378" stroke="#3c3836"/>
+<text x="64" y="123" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">200</text>
+<path d="M72 92H378" stroke="#3c3836"/>
+<text x="64" y="96" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">250</text>
+<path d="M72 65H378" stroke="#3c3836"/>
+<text x="64" y="69" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="400">300</text>
+<path d="M72.00 164.90C79.85 171.74 87.69 179.30 95.54 185.42C103.38 191.54 111.23 203.78 119.08 203.78C126.92 203.78 134.77 200.54 142.62 200.54C150.46 200.54 158.31 210.80 166.15 210.80C174.00 210.80 181.85 205.22 189.69 202.70C197.54 200.18 205.38 197.66 213.23 195.14C221.08 192.62 228.92 111.44 236.77 111.44C244.62 111.44 252.46 126.02 260.31 126.02C268.15 126.02 276.00 80.12 283.85 80.12C291.69 80.12 299.54 112.52 307.38 128.72C315.23 144.92 323.08 189.74 330.92 189.74C338.77 189.74 346.62 129.26 354.46 129.26C362.31 129.26 370.15 184.70 378.00 212.42" fill="none" stroke="#fe8019" stroke-width="2.5"/>
+<circle cx="72" cy="164.9" r="3.6" fill="#fe8019"/>
+<text x="72" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">15</text>
+<circle cx="95.5385" cy="185.42" r="3.6" fill="#fe8019"/>
+<text x="95.5385" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">16</text>
+<circle cx="119.077" cy="203.78" r="3.6" fill="#fe8019"/>
+<text x="119.077" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">17</text>
+<circle cx="142.615" cy="200.54" r="3.6" fill="#fe8019"/>
+<text x="142.615" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">18</text>
+<circle cx="166.154" cy="210.8" r="3.6" fill="#fe8019"/>
+<text x="166.154" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">19</text>
+<circle cx="189.692" cy="202.7" r="3.6" fill="#fe8019"/>
+<text x="189.692" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">20</text>
+<circle cx="213.231" cy="195.14" r="3.6" fill="#fe8019"/>
+<text x="213.231" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">21</text>
+<circle cx="236.769" cy="111.44" r="3.6" fill="#fe8019"/>
+<text x="236.769" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">22</text>
+<circle cx="260.308" cy="126.02" r="3.6" fill="#fe8019"/>
+<text x="260.308" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">23</text>
+<circle cx="283.846" cy="80.12" r="3.6" fill="#fe8019"/>
+<text x="283.846" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">24</text>
+<circle cx="307.385" cy="128.72" r="3.6" fill="#fe8019"/>
+<text x="307.385" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">25</text>
+<circle cx="330.923" cy="189.74" r="3.6" fill="#fe8019"/>
+<text x="330.923" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">26</text>
+<circle cx="354.462" cy="129.26" r="3.6" fill="#fe8019"/>
+<text x="354.462" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">27</text>
+<circle cx="378" cy="212.42" r="3.6" fill="#fe8019"/>
+<text x="378" y="249" font-size="14" text-anchor="middle" fill="#8ec07c" font-weight="400">28</text>
+</svg>

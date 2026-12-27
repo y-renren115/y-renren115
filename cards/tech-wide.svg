@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+<title>Top Languages by Repo and Top Technologies by Project</title>
+<desc>Ruby: 6, TypeScript: 6, Vue.js: 3, JavaScript: 3, Java: 2 React: 8, AWS: 6, Next.js: 4, Ruby on Rails: 4, Spring Boot: 3, PostgreSQL: 3</desc>
+<rect width="424" height="220" rx="5" fill="#282828"/>
+<text x="24" y="38" font-size="22" text-anchor="start" fill="#fabd2f" font-weight="600">Top Languages by Repo</text>
+<rect x="25" y="76.0" width="12" height="12" rx="2" fill="#b05556"/>
+<text x="48" y="87" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">Ruby</text>
+<text x="201" y="87" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">6</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#b05556" stroke-width="28" stroke-dasharray="99.7518 339.2920" transform="rotate(-88.92 322 131)"/>
+<rect x="25" y="101.0" width="12" height="12" rx="2" fill="#3178c6"/>
+<text x="48" y="112" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">TypeScript</text>
+<text x="201" y="112" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">6</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#3178c6" stroke-width="28" stroke-dasharray="99.7518 339.2920" transform="rotate(19.08 322 131)"/>
+<rect x="25" y="126.0" width="12" height="12" rx="2" fill="#41b883"/>
+<text x="48" y="137" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">Vue.js</text>
+<text x="201" y="137" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">3</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#41b883" stroke-width="28" stroke-dasharray="48.8580 339.2920" transform="rotate(127.08 322 131)"/>
+<rect x="25" y="151.0" width="12" height="12" rx="2" fill="#f1e05a"/>
+<text x="48" y="162" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">JavaScript</text>
+<text x="201" y="162" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">3</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#f1e05a" stroke-width="28" stroke-dasharray="48.8580 339.2920" transform="rotate(181.08 322 131)"/>
+<rect x="25" y="176.0" width="12" height="12" rx="2" fill="#b07219"/>
+<text x="48" y="187" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">Java</text>
+<text x="201" y="187" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">2</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#b07219" stroke-width="28" stroke-dasharray="31.8934 339.2920" transform="rotate(235.08 322 131)"/>
+<g transform="translate(436 0)">
+<rect width="424" height="220" rx="5" fill="#282828"/>
+<text x="24" y="38" font-size="22" text-anchor="start" fill="#fabd2f" font-weight="600">Top Technologies by Project</text>
+<rect x="25" y="63.5" width="12" height="12" rx="2" fill="#61dafb"/>
+<text x="48" y="74.5" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">React</text>
+<text x="201" y="74.5" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">8</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#61dafb" stroke-width="28" stroke-dasharray="94.9048 339.2920" transform="rotate(-88.92 322 131)"/>
+<rect x="25" y="88.5" width="12" height="12" rx="2" fill="#ff9900"/>
+<text x="48" y="99.5" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">AWS</text>
+<text x="201" y="99.5" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">6</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#ff9900" stroke-width="28" stroke-dasharray="70.6697 339.2920" transform="rotate(13.9371 322 131)"/>
+<rect x="25" y="113.5" width="12" height="12" rx="2" fill="#d5c4a1"/>
+<text x="48" y="124.5" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">Next.js</text>
+<text x="201" y="124.5" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">4</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#d5c4a1" stroke-width="28" stroke-dasharray="46.4345 339.2920" transform="rotate(91.08 322 131)"/>
+<rect x="25" y="138.5" width="12" height="12" rx="2" fill="#d03831"/>
+<text x="48" y="149.5" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">Ruby on Rails</text>
+<text x="201" y="149.5" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">4</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#d03831" stroke-width="28" stroke-dasharray="46.4345 339.2920" transform="rotate(142.509 322 131)"/>
+<rect x="25" y="163.5" width="12" height="12" rx="2" fill="#6db33f"/>
+<text x="48" y="174.5" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">Spring Boot</text>
+<text x="201" y="174.5" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">3</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#6db33f" stroke-width="28" stroke-dasharray="34.3170 339.2920" transform="rotate(193.937 322 131)"/>
+<rect x="25" y="188.5" width="12" height="12" rx="2" fill="#83a598"/>
+<text x="48" y="199.5" font-size="14" text-anchor="start" fill="#8ec07c" font-weight="400">PostgreSQL</text>
+<text x="201" y="199.5" font-size="14" text-anchor="end" fill="#8ec07c" font-weight="600">3</text>
+<circle cx="322" cy="131" r="54" fill="none" stroke="#83a598" stroke-width="28" stroke-dasharray="34.3170 339.2920" transform="rotate(232.509 322 131)"/>
+</g>
+</svg>
